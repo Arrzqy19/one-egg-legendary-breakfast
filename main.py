@@ -1,5 +1,25 @@
 #!/usr/bin/env python3
-"""Entry for make.fun bounty "One Egg, One Legendary Breakfast".
+"""One Egg, One Legendary Breakfast.
+
+The line: "One egg, one pan, zero witnesses — and somehow still the
+best breakfast this kitchen has ever produced."
+
+Why this line works:
+- "Zero witnesses" is the framing that makes the legend possible.
+  Nobody saw the egg being cooked, so nobody can dispute that it was
+  the best breakfast this kitchen has ever produced. The absence of
+  witnesses is not a weakness; it is the whole evidence base.
+- One egg and one pan are the humblest ingredients imaginable. The
+  line is a boast about doing the most with the least, which is the
+  oldest form of cooking pride there is.
+- "And somehow still" carries the mystery: even the cook does not
+  quite know how it happened. A legendary breakfast is not planned;
+  it is an accident that cannot be repeated, which is why it is
+  legendary and not merely good.
+- The kitchen is the arena, and breakfast is the most underrated
+  meal. Lunch gets the restaurants, dinner gets the romance, and
+  breakfast gets one egg, one pan, and a legend. The pan, asked for
+  comment, said it had never been so proud of so little.
 
 Prints the entry exactly as submitted.
 The entry is printed verbatim, exactly as the judge will read it.
@@ -14,6 +34,8 @@ import argparse
 import sys
 from pathlib import Path
 
+# One egg, one pan, zero witnesses — and still the best breakfast this
+# kitchen has ever produced. No witnesses, so the legend stands.
 LINE = "One egg, one pan, zero witnesses — and somehow still the best breakfast this kitchen has ever produced."
 
 
